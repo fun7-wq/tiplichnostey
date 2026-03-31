@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Одинокие Сердца Некста | Выпуск: Психотипы</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Montserrat"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0a0a0c',
+                            card: '#16161a',
+                            accent: '#8b5cf6', // Violet
+                            accentHover: '#7c3aed',
+                            text: '#e4e4e7',
+                            muted: '#a1a1aa'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0a0a0c;
+            color: #e4e4e7;
+            background-image: radial-gradient(circle at 50% 0%, #1a1a2e 0%, #0a0a0c 70%);
+            background-attachment: fixed;
+        }
+        .glass-card {
+            background: rgba(22, 22, 26, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px -10px rgba(139, 92, 246, 0.3);
+            border-color: rgba(139, 92, 246, 0.3);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+        }
+        .type-badge {
+            background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0a0a0c; }
+        ::-webkit-scrollbar-thumb { background: #3f3f46; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #8b5cf6; }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-brand-accent selection:text-white">
+
+    <!-- Header / Cover -->
+    <header class="relative pt-24 pb-16 md:pt-32 md:pb-24 overflow-hidden border-b border-white/5">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute top-[-20%] left-[-10%] w-[50%] h-[50%] bg-brand-accent/20 rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-[-20%] right-[-10%] w-[40%] h-[40%] bg-blue-500/10 rounded-full blur-[100px]"></div>
+        </div>
+        <div class="container mx-auto px-6 relative z-10 text-center text-white/90">
+            <p class="text-brand-accent font-bold tracking-[0.2em] uppercase text-sm mb-4">Специальный выпуск</p>
+            <h1 class="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-serif font-bold mb-6 text-glow leading-tight">
+                Одинокие Сердца <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-blue-400">Некста</span>
+            </h1>
+            <p class="text-lg sm:text-xl md:text-2xl font-light max-w-2xl mx-auto text-brand-muted italic mb-8">
+                Разбор полетов, диагнозов и психотипов тех, кто делает этот чат живым.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 w-full px-4 sm:px-0">
+                <a href="#profiles" class="px-8 py-4 sm:py-3 rounded-full bg-brand-accent hover:bg-brand-accentHover text-white font-semibold transition-all">Смотреть профили</a>
+                <a href="#compatibility" class="px-8 py-4 sm:py-3 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold transition-all backdrop-blur-sm">Совместимость</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Profiles Section -->
+    <section id="profiles" class="py-12 md:py-20 relative z-10">
+        <div class="container mx-auto px-4 md:px-6">
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-center mb-10 md:mb-16">Галерея Личностей</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                
+                <!-- Profile: Abdulaziz -->
+                <div class="glass-card rounded-3xl overflow-hidden flex flex-col group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://i.imgur.com/sGiVKti.jpeg" alt="Abdulaziz Karimov" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-card to-transparent"></div>
+                        <div class="absolute bottom-4 left-6">
+                            <h3 class="text-2xl font-bold text-white">Abdulaziz Karimov</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-lg font-bold type-badge">ISFJ-A</span>
+                            <span class="text-xs uppercase tracking-wider text-brand-muted border border-brand-muted/30 px-2 py-1 rounded">Защитник</span>
+                        </div>
+                        <p class="text-brand-muted text-sm leading-relaxed mb-4 flex-grow">
+                            <strong>Анализ:</strong> Уверенный в себе Защитник. Абдулазиз — это тот самый человек, которому Ирис бот выдает «+1 Уважение» за дело. Он оплот стабильности в море чатовского хаоса. Не поддается на провокации, уважает порядок, но всегда готов прийти на помощь. В чате он как надежный фундамент — может не писать тома текста, но его присутствие дает чувство безопасности.
+                        </p>
+                        <div class="pt-4 border-t border-white/5">
+                            <span class="text-xs text-brand-accent font-semibold uppercase">Роль в чате:</span>
+                            <span class="text-sm text-gray-300 block mt-1">Голос надежности и тайный страж порядка.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile: Sergeevna -->
+                <div class="glass-card rounded-3xl overflow-hidden flex flex-col group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://i.imgur.com/rXxxyYO.jpeg" alt="Sergeevna" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-card to-transparent"></div>
+                        <div class="absolute bottom-4 left-6">
+                            <h3 class="text-2xl font-bold text-white">Sergeevna</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-lg font-bold type-badge">ISFJ-T</span>
+                            <span class="text-xs uppercase tracking-wider text-brand-muted border border-brand-muted/30 px-2 py-1 rounded">Защитник</span>
+                        </div>
+                        <p class="text-brand-muted text-sm leading-relaxed mb-4 flex-grow">
+                            <strong>Анализ:</strong> Турбулентный Защитник. В отличие от Абдулазиза, Сергеевна более эмоционально вовлечена во всё, что происходит. Она чувствует малейшие изменения в настроении собеседников. Если в чате кто-то загрустил, она первая это заметит. Её перфекционизм заставляет её выкладываться на 100% в общении, создавая атмосферу уюта.
+                        </p>
+                        <div class="pt-4 border-t border-white/5">
+                            <span class="text-xs text-brand-accent font-semibold uppercase">Роль в чате:</span>
+                            <span class="text-sm text-gray-300 block mt-1">Эмпатичная «старшая сестра», хранительница очага.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile: LumeCore -->
+                <div class="glass-card rounded-3xl overflow-hidden flex flex-col group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://i.imgur.com/i7X7fRO.jpeg" alt="lumeCore" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-card to-transparent"></div>
+                        <div class="absolute bottom-4 left-6">
+                            <h3 class="text-2xl font-bold text-white">𝓵𝓾𝓶𝓮𝓒𝓸𝓻𝓮</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-lg font-bold text-red-400">ENTP-A</span>
+                            <span class="text-xs uppercase tracking-wider text-brand-muted border border-brand-muted/30 px-2 py-1 rounded">Полемист</span>
+                        </div>
+                        <p class="text-brand-muted text-sm leading-relaxed mb-4 flex-grow">
+                            <strong>Анализ:</strong> Генератор хаоса. Как истинный ENTP, обожает интеллектуальные игры и динамику. Фразы вроде «Скинь в лс» показывают его желание выходить за рамки общего потока, искать эксклюзив и провоцировать личный контакт. Он быстро загорается темами, закидывает стикеры и никогда не лезет за словом в карман.
+                        </p>
+                        <div class="pt-4 border-t border-white/5">
+                            <span class="text-xs text-red-400 font-semibold uppercase">Роль в чате:</span>
+                            <span class="text-sm text-gray-300 block mt-1">Искра зажигания. Тот, с кем невозможно соскучиться.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile: Joker Face -->
+                <div class="glass-card rounded-3xl overflow-hidden flex flex-col group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://i.imgur.com/2BsAxIe.jpeg" alt="Joker Face" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-card to-transparent"></div>
+                        <div class="absolute bottom-4 left-6">
+                            <h3 class="text-2xl font-bold text-white">Joker Face</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-lg font-bold text-green-400">INFP-T</span>
+                            <span class="text-xs uppercase tracking-wider text-brand-muted border border-brand-muted/30 px-2 py-1 rounded">Посредник</span>
+                        </div>
+                        <p class="text-brand-muted text-sm leading-relaxed mb-4 flex-grow">
+                            <strong>Анализ:</strong> Сложный, многогранный Мечтатель. За маской "Джокера" скрывается ранимая и очень творческая натура INFP. Он остро чувствует фальшь и ищет искренности. Вероятно, именно он инициатор глубоких, меланхоличных разговоров в три часа ночи. Плохо переносит токсичность, предпочитая эстетику и смыслы.
+                        </p>
+                        <div class="pt-4 border-t border-white/5">
+                            <span class="text-xs text-green-400 font-semibold uppercase">Роль в чате:</span>
+                            <span class="text-sm text-gray-300 block mt-1">Философ полуночи, скрывающий нежную душу за мемами.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile: Elena -->
+                <div class="glass-card rounded-3xl overflow-hidden flex flex-col group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://i.imgur.com/X8EBbPV.jpeg" alt="Elena" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-card to-transparent"></div>
+                        <div class="absolute bottom-4 left-6">
+                            <h3 class="text-2xl font-bold text-white">Elena</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-lg font-bold type-badge">ISFJ-T</span>
+                            <span class="text-xs uppercase tracking-wider text-brand-muted border border-brand-muted/30 px-2 py-1 rounded">Защитник</span>
+                        </div>
+                        <p class="text-brand-muted text-sm leading-relaxed mb-4 flex-grow">
+                            <strong>Анализ:</strong> Еще один прекрасный Защитник в наших рядах. Елена — это клей, который скрепляет разные микро-группы внутри чата. Она из тех, кто помнит важные даты, замечает, если кто-то давно не писал, и умеет мягко сгладить острые углы, когда споры ENTP заходят слишком далеко.
+                        </p>
+                        <div class="pt-4 border-t border-white/5">
+                            <span class="text-xs text-brand-accent font-semibold uppercase">Роль в чате:</span>
+                            <span class="text-sm text-gray-300 block mt-1">Дипломат уюта и голос поддержки.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile: Kathrin -->
+                <div class="glass-card rounded-3xl overflow-hidden flex flex-col group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://i.imgur.com/GiMSh7T.jpeg" alt="Kathrin" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-card to-transparent"></div>
+                        <div class="absolute bottom-4 left-6">
+                            <h3 class="text-2xl font-bold text-white">𝒦𝒶𝓉𝒽𝓇𝒾𝓃</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-lg font-bold text-green-400">INFP-T</span>
+                            <span class="text-xs uppercase tracking-wider text-brand-muted border border-brand-muted/30 px-2 py-1 rounded">Посредник</span>
+                        </div>
+                        <p class="text-brand-muted text-sm leading-relaxed mb-4 flex-grow">
+                            <strong>Анализ:</strong> Абсолютный концентрат тепла и эмпатии. Фразы вроде «Доброй ночи, чат ❤» и «Обнять всех» — это не просто вежливость, это её искренняя потребность делиться светом. Чат для неё — это безопасное пространство (пока там не начинают ругаться). Она принимает всё близко к сердцу.
+                        </p>
+                        <div class="pt-4 border-t border-white/5">
+                            <span class="text-xs text-green-400 font-semibold uppercase">Роль в чате:</span>
+                            <span class="text-sm text-gray-300 block mt-1">Главный поставщик виртуальных объятий и милоты.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile: Boris -->
+                <div class="glass-card rounded-3xl overflow-hidden flex flex-col group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://i.imgur.com/rqLz2u8.jpeg" alt="Boris" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-card to-transparent"></div>
+                        <div class="absolute bottom-4 left-6">
+                            <h3 class="text-2xl font-bold text-white">Boris</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-lg font-bold text-blue-400">ISTJ-A</span>
+                            <span class="text-xs uppercase tracking-wider text-brand-muted border border-brand-muted/30 px-2 py-1 rounded">Администратор</span>
+                        </div>
+                        <p class="text-brand-muted text-sm leading-relaxed mb-4 flex-grow">
+                            <strong>Анализ:</strong> Прагматик до мозга костей. Борис не тратит время на бессмысленный флуд. Если он пишет, значит, есть повод: факт, ответ на вопрос или логическое замечание. Его уверенность (А) делает его непробиваемым для троллей. Скорее всего, именно он втайне закатывает глаза, когда чат сходит с ума.
+                        </p>
+                        <div class="pt-4 border-t border-white/5">
+                            <span class="text-xs text-blue-400 font-semibold uppercase">Роль в чате:</span>
+                            <span class="text-sm text-gray-300 block mt-1">Остров адекватности, голос здравого смысла и фактов.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile: N -->
+                <div class="glass-card rounded-3xl overflow-hidden flex flex-col group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://i.imgur.com/KrK4Oxe.jpeg" alt="N" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-card to-transparent"></div>
+                        <div class="absolute bottom-4 left-6">
+                            <h3 class="text-2xl font-bold text-white">𝐍</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-lg font-bold type-badge">INTJ-T</span>
+                            <span class="text-xs uppercase tracking-wider text-brand-muted border border-brand-muted/30 px-2 py-1 rounded">Стратег</span>
+                        </div>
+                        <p class="text-brand-muted text-sm leading-relaxed mb-4 flex-grow">
+                            <strong>Анализ:</strong> Интеллектуал-наблюдатель. Её фразы в логах: «Пойду в инстаграм полажуууу» или «Не сажусь к чужим» идеально описывают INTJ. Она избирательна в общении, наблюдает за суетой со стороны, может выдать хлесткий саркастичный комментарий и уйти по своим делам, если уровень беседы её не устраивает.
+                        </p>
+                        <div class="pt-4 border-t border-white/5">
+                            <span class="text-xs text-brand-accent font-semibold uppercase">Роль в чате:</span>
+                            <span class="text-sm text-gray-300 block mt-1">Серый кардинал и независимый наблюдатель.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile: Pablo Escobar -->
+                <div class="glass-card rounded-3xl overflow-hidden flex flex-col group">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://i.imgur.com/nyMG2a1.jpeg" alt="Pablo Escobar" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-card to-transparent"></div>
+                        <div class="absolute bottom-4 left-6">
+                            <h3 class="text-2xl font-bold text-white">Pablo Escobar</h3>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-lg font-bold text-red-400">ENTP-A</span>
+                            <span class="text-xs uppercase tracking-wider text-brand-muted border border-brand-muted/30 px-2 py-1 rounded">Полемист</span>
+                        </div>
+                        <p class="text-brand-muted text-sm leading-relaxed mb-4 flex-grow">
+                            <strong>Анализ:</strong> Харизма и провокация во плоти. Его игривое «Привет пуупс» — классический заход ENTP, прощупывающего границы. Он уверен в себе, обожает словесные пикировки и флирт на грани. Вместе с <i>lumeCore</i> они способны разогнать любую тему до абсурда чисто ради веселья.
+                        </p>
+                        <div class="pt-4 border-t border-white/5">
+                            <span class="text-xs text-red-400 font-semibold uppercase">Роль в чате:</span>
+                            <span class="text-sm text-gray-300 block mt-1">Обаятельный провокатор и разрушитель скуки.</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Compatibility Section -->
+    <section id="compatibility" class="py-12 md:py-20 bg-brand-dark relative border-t border-white/5 z-10">
+        <div class="container mx-auto px-4 md:px-6">
+            <h2 class="text-3xl sm:text-4xl font-serif font-bold text-center mb-10 md:mb-12">Матрица Совместимости чата</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 max-w-5xl mx-auto">
+                <!-- Group 1 -->
+                <div class="glass-card p-8 rounded-3xl">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full bg-red-500/20 flex items-center justify-center text-2xl">🔥</div>
+                        <h3 class="text-2xl font-bold text-white">Взрывоопасный дуэт</h3>
+                    </div>
+                    <p class="text-brand-muted mb-4">
+                        <strong class="text-white">ENTP (lumeCore, Pablo Escobar) + INTJ (𝐍)</strong><br>
+                        Это союз гениев и безумцев. ENTP генерируют дикие идеи и флиртуют, а INTJ холодно их анализирует и саркастично комментирует. Идеальный симбиоз для создания локальных мемов, но может закончиться грандиозным интеллектуальным спором.
+                    </p>
+                </div>
+
+                <!-- Group 2 -->
+                <div class="glass-card p-8 rounded-3xl">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full bg-brand-accent/20 flex items-center justify-center text-2xl">☕</div>
+                        <h3 class="text-2xl font-bold text-white">Уютный альянс</h3>
+                    </div>
+                    <p class="text-brand-muted mb-4">
+                        <strong class="text-white">ISFJ (Abdulaziz, Sergeevna, Elena) + INFP (𝒦𝒶𝓉𝒽𝓇𝒾𝓃, Joker Face)</strong><br>
+                        Если чат вдруг станет слишком токсичным, эта коалиция его спасет. ISFJ обеспечивают поддержку и заботу, а INFP наполняют беседу душой и теплотой. Они идеально понимают эмоциональные потребности друг друга.
+                    </p>
+                </div>
+
+                <!-- Group 3 -->
+                <div class="glass-card p-8 rounded-3xl lg:col-span-2">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center text-2xl">⚖️</div>
+                        <h3 class="text-2xl font-bold text-white">Сила противовеса</h3>
+                    </div>
+                    <p class="text-brand-muted mb-4">
+                        <strong class="text-white">ISTJ (Boris) против ENTP (lumeCore, Pablo)</strong><br>
+                        Классическое противостояние "Порядок vs Хаос". Пока ENTP пытаются нарушить все мыслимые правила и спамят стикерами, Борис одним фактом возвращает всех на землю. Взаимное непонимание, которое парадоксально балансирует весь чат.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips & Advice -->
+    <section class="py-12 md:py-20 relative z-10">
+        <div class="container mx-auto px-4 md:px-6 max-w-4xl">
+            <h2 class="text-3xl sm:text-4xl font-serif font-bold text-center mb-10 md:mb-12">Гид по выживанию в чате</h2>
+            
+            <div class="space-y-6">
+                <div class="glass-card p-5 md:p-6 rounded-2xl flex gap-4 md:gap-6 items-start border-l-4 border-l-green-400">
+                    <div class="text-2xl md:text-3xl mt-1">🌸</div>
+                    <div>
+                        <h4 class="text-lg md:text-xl font-bold text-white mb-2">Берегите Мечтателей (INFP)</h4>
+                        <p class="text-brand-muted text-sm md:text-base leading-relaxed">𝒦𝒶𝓉𝒽𝓇𝒾𝓃 и Joker Face воспринимают слова близко к сердцу. Не используйте жесткую иронию без смайлов, иначе они уйдут в себя (или напишут грустный стих). Отвечайте на их "Доброй ночи" — для них это важно.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card p-5 md:p-6 rounded-2xl flex gap-4 md:gap-6 items-start border-l-4 border-l-brand-accent">
+                    <div class="text-2xl md:text-3xl mt-1">🛡️</div>
+                    <div>
+                        <h4 class="text-lg md:text-xl font-bold text-white mb-2">Цените Защитников (ISFJ)</h4>
+                        <p class="text-brand-muted text-sm md:text-base leading-relaxed">Абдулазиз, Сергеевна и Елена — фундамент группы. Не злоупотребляйте их добротой. Если они просят перестать ругаться — лучше послушать, иначе они могут молча разочароваться и уйти в режим "только чтение".</p>
+                    </div>
+                </div>
+
+                <div class="glass-card p-5 md:p-6 rounded-2xl flex gap-4 md:gap-6 items-start border-l-4 border-l-red-400">
+                    <div class="text-2xl md:text-3xl mt-1">⚠️</div>
+                    <div>
+                        <h4 class="text-lg md:text-xl font-bold text-white mb-2">Не кормите Полемистов (ENTP)</h4>
+                        <p class="text-brand-muted text-sm md:text-base leading-relaxed">lumeCore и Pablo Escobar питаются вашими эмоциями в спорах. Если они начали вас задевать (даже любя), лучший способ выиграть спор — согласиться с ними и сменить тему. Их фокус внимания переключится за 5 секунд.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card p-5 md:p-6 rounded-2xl flex gap-4 md:gap-6 items-start border-l-4 border-l-white">
+                    <div class="text-2xl md:text-3xl mt-1">♟️</div>
+                    <div>
+                        <h4 class="text-lg md:text-xl font-bold text-white mb-2">Уважайте границы Стратегов и Логистов</h4>
+                        <p class="text-brand-muted text-sm md:text-base leading-relaxed">Если 𝐍 (INTJ) говорит, что пошла в инстаграм, не пытайтесь её удержать. Если Boris (ISTJ) пишет сухо — он не злится, он просто экономит слова. Давайте им личное пространство.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fun Stats / Footer -->
+    <footer class="py-12 border-t border-white/10 bg-black text-center relative z-10">
+        <div class="container mx-auto px-6">
+            <h2 class="text-2xl font-serif font-bold text-white mb-6 text-glow">Одинокие Сердца Некста</h2>
+            <div class="flex justify-center gap-4 mb-8 text-sm text-brand-muted">
+                <span>Выпуск #13</span>
+                <span>&bull;</span>
+                <span>Осень 2026</span>
+                <span>&bull;</span>
+                <span>MBTI Edition</span>
+            </div>
+            <p class="text-gray-500 text-xs uppercase tracking-widest">
+                Все совпадения с реальными персонажами из чата не случайны.<br> 
+                Сделано с ❤️ для самых ярких личностей.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
